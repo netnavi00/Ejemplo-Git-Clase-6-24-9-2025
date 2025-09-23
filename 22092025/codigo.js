@@ -64,3 +64,23 @@ function dividirNumeros() {
         document.getElementById("cajaResultado").value = division.toFixed(2); //Regresa el resultado en Division
     }
 }
+
+function calcularLongitudCadena() {
+    cadena = document.getElementById("cajaCadena").value; //Almacena el dato del box cadena
+    longitud = cadena.length; //Operacion
+    document.getElementById("cajaLongitud").value = longitud; //Regresa el resultado en Longitud
+}   
+
+function convertirAMayusculas() {
+    texto = document.getElementById("cajaTexto").value; //Almacena el dato del box texto
+    textoMayusculas = texto.toUpperCase(); //Operacion
+    document.getElementById("cajaTextoConvertido").value = textoMayusculas; //Regresa el resultado en Mayusculas
+}
+
+function convertirAMinusculas() {
+    texto = document.getElementById("cajaTexto").value; //Almacena el dato del box texto
+    textoMinusculas = texto.toLowerCase(); //Operacion
+    document.getElementById("cajaTextoConvertido").value = textoMinusculas; //Regresa el resultado en Minusculas
+}
+
+
