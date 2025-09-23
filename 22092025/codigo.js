@@ -83,4 +83,11 @@ function convertirAMinusculas() {
     document.getElementById("cajaTextoConvertido").value = textoMinusculas; //Regresa el resultado en Minusculas
 }
 
+function formatearFecha() {
+    dia = document.getElementById("cajaDia").value;
+    mes = document.getElementById("cajaMes").value;
+    anio = document.getElementById("cajaAnio").value;
+    fechaFormateada = dia + "/" + mes + "/" + anio; //Operacion
+    document.getElementById("cajaFechaFormateada").value = fechaFormateada; //Regresa el resultado en Fecha
+}   
 
