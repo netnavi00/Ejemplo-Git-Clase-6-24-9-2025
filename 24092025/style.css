@@ -1,0 +1,28 @@
+/* Regla para aplicar a todos los h1 de la pagina
+tipoComponente{
+atributo que vas a aplicar
+}
+*/
+h1 {
+    color: DeepPink;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}       
+
+h2 {
+    color: green;
+}
+
+label {
+    color: DeepSkyBlue;
+}
+
+button {
+    color: rgb(135, 12, 12);
+}   
+
+/* color a toda la pagina (fondo) */
+
+body {
+    background-color: rgb(129, 123, 123);
+}
